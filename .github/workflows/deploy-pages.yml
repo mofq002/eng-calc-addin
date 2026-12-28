@@ -30,10 +30,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # 首次使用前，请在仓库 Settings → Pages → Build and deployment 中把 Source 设为 GitHub Actions
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Build Pages site and share package
         run: |
