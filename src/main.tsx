@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import App from './App';
+import { StartupGate } from './components/StartupGate';
 import './styles.css';
 
 function mountApp() {
@@ -8,7 +8,7 @@ function mountApp() {
   if (!container) return;
   createRoot(container).render(
     <StrictMode>
-      <App />
+      <StartupGate />
     </StrictMode>
   );
 }

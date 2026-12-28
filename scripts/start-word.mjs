@@ -89,5 +89,5 @@ child.unref();
 
 console.log('已把插件注册到 Microsoft Word，并用微软 Word 打开插件测试文档：');
 console.log(docxPath);
-console.log('Word 打开后，插件侧边栏应自动出现在右侧；也可查看“开始”选项卡右侧“工程计算 / 公式计算”按钮。');
+console.log('Word 打开后，插件侧边栏会先弹出“是否加载插件”确认框，点“同意加载”后进入面板；也可查看“开始”选项卡右侧“工程计算 / 公式计算”按钮。');
 console.log('请保持 npm.cmd run dev 窗口运行；结束调试可运行 npm.cmd run stop 移除注册。');
