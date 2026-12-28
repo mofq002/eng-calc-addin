@@ -1,0 +1,40 @@
+{
+  "name": "word-eng-calc-addin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "面向工程施工计算书的 Word 公式计算、变量联动、条件结论与正文自动刷新插件",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "cert": "office-addin-dev-certs install",
+    "start": "node scripts/start-word.mjs",
+    "stop": "node scripts/stop-word.mjs",
+    "validate:manifest": "office-addin-manifest validate manifest.xml",
+    "release:pages": "node scripts/build-share-package.mjs",
+    "validate:release": "office-addin-manifest validate dist/manifest.xml",
+    "setup:icons": "node scripts/generate-icons.mjs",
+    "postinstall": "node scripts/copy-mathlive-assets.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "mathjs": "^14.4.0",
+    "mathlive": "^0.105.3",
+    "mathml2omml": "^0.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.483",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "office-addin-debugging": "^7.0.1",
+    "office-addin-dev-certs": "^2.0.5",
+    "office-addin-manifest": "^2.0.5",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
